@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hollenriedernik_lab.twa",
+        "sha256_cert_fingerprints": ["26:CB:02:84:2D:E2:56:57:CB:91:7B:FC:5F:E3:CF:CA:5E:66:B8:A7:80:C5:93:18:50:75:F4:FF:53:DF:72:39"]
+      }
+    }]
 
